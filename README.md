@@ -1,20 +1,20 @@
 <!-- ========================================================
-  ✨ GEN-Z STYLE RESPONSIVE GITHUB PROFILE README ✨
+  ✨ GITHUB PROFILE IDE STYLE ✨
   User: Aldi Vandiaz Maulana (aldievanz)
-  Fully responsive for GitHub Web & GitHub Mobile App 📱💻
 ======================================================== -->
 
 <div align="center">
-
-  <!-- Responsive Animated Typing Header -->
+  <!-- Responsive Animated IDE/Terminal Header -->
   <a href="https://github.com/aldievanz">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=30&center=true&vCenter=true&width=500&height=70&duration=3500&lines=Hi+There!+👋+I'm+Aldi+Vandiaz;Fullstack+%26+Mobile+Developer+🚀;Living+in+My+Main+Character+Era+✨;Slayin'+Bugs+Since+Day+1+💅;" alt="Typing SVG" style="max-width: 100%; height: auto;" />
+    <picture>
+      <!-- Shows the dark IDE theme if the user's GitHub is in dark mode -->
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aldievanz/aldievanz/main/dark.svg">
+      <!-- Shows the light IDE theme if the user's GitHub is in light mode -->
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aldievanz/aldievanz/main/light.svg">
+      <!-- Fallback image -->
+      <img alt="Aldi's GitHub Profile README" src="https://raw.githubusercontent.com/aldievanz/aldievanz/main/dark.svg">
+    </picture>
   </a>
-
-  <p>
-    <b>Fullstack & Mobile Developer from Indonesia 🇮🇩</b><br>
-    <sub><i>"Turning caffeine into clean code & overthinking into cool apps ☕✨"</i></sub>
-  </p>
 
   <!-- Status Badges -->
   <p>
@@ -27,7 +27,6 @@
   <p>
     <img src="https://komarev.com/ghpvc/?username=aldievanz&label=Profile%20Views%20👀&color=7b2cbf&style=for-the-badge" alt="Profile Views" />
   </p>
-
 </div>
 
 ---
@@ -50,7 +49,7 @@ const aldi = {
 };
 ```
 
-- 👨‍💻 **What I Do:** Building seamless web & mobile experiences.
+- 👨💻 **What I Do:** Building seamless web & mobile experiences.
 - ⚡ **Fun Fact:** My code works on the 3rd try... usually. 🗿
 - 👯 **Looking to collaborate:** On cool open-source projects & innovative startups.
 - 📫 **Reach Me Out:** Instagram ➔ [@aldivanz.m](https://www.instagram.com/aldivanz.m/)
