@@ -78,7 +78,7 @@ fun_fact: "My code works on the 3rd try... usually 😅"
 
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aldievanz&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aldievanz&theme=tokyonight&hide_border=true" width="48%"/>
+<img src="https://streak-stats.demolab.com/?user=aldievanz&theme=tokyonight&hide_border=true" width="48%"/>
 </div>
 
 <div align="center">
